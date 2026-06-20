@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Đồng hành cùng Luân Võ</title>
+<meta name="description" content="App đối tác của Luân Võ. Theo dõi hành trình giới thiệu khách hàng và nhận quà cảm ơn.">
+<meta name="theme-color" content="#1E88E5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/icons/tabler-icons.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="topbar-mark">LV</div>
+      <span>Luân Võ</span>
+    </div>
+    <div class="topbar-avatar" aria-label="Hồ sơ">PT</div>
+  </header>
+
+  <aside class="sidebar" aria-label="Điều hướng chính">
+    <div class="sidebar-brand">
+      <div class="sidebar-mark">LV</div>
+      <div class="sidebar-brand-text">
+        <div class="sidebar-brand-name">Luân Võ</div>
+        <div class="sidebar-brand-sub">Đồng hành cùng anh chị</div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a class="sidebar-nav-item active" data-nav="overview" href="#overview">
+        <i class="ti ti-layout-dashboard" aria-hidden="true"></i>
+        <span>Tổng quan</span>
+      </a>
+      <a class="sidebar-nav-item" data-nav="referrals" href="#referrals">
+        <i class="ti ti-users" aria-hidden="true"></i>
+        <span>Khách giới thiệu</span>
+      </a>
+      <a class="sidebar-nav-item" data-nav="rewards" href="#rewards">
+        <i class="ti ti-gift" aria-hidden="true"></i>
+        <span>Phần quà</span>
+      </a>
+      <a class="sidebar-nav-item" data-nav="tools" href="#tools">
+        <i class="ti ti-folder" aria-hidden="true"></i>
+        <span>Công cụ</span>
+      </a>
+      <a class="sidebar-nav-item" data-nav="profile" href="#profile">
+        <i class="ti ti-user" aria-hidden="true"></i>
+        <span>Hồ sơ</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="sidebar-user-avatar">PT</div>
+        <div class="sidebar-user-info">
+          <div class="sidebar-user-name">Phúc Trần</div>
+          <div class="sidebar-user-meta">Đối tác từ 3/2026</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <section class="view active" data-view="overview" aria-labelledby="overview-title">
+      <div class="greeting">
+        <h1 class="greeting-hello" id="overview-title">Chào anh Phúc Trần</h1>
+        <p class="greeting-date" id="today-date">Thứ bảy, 20 tháng 6</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-label">Đã giới thiệu</div>
+          <div class="stat-value">5</div>
+          <div class="stat-meta">Từ tháng 3</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Đang xử lý</div>
+          <div class="stat-value">3</div>
+          <div class="stat-meta">Luân đang làm việc</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Thành công</div>
+          <div class="stat-value">1</div>
+          <div class="stat-meta">Đã triển khai Base</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title">Cần để ý</div>
+        </div>
+
+        <div class="card card-highlight" onclick="goto('rewards')">
+          <div class="card-row">
+            <div class="card-icon"><i class="ti ti-gift" aria-hidden="true"></i></div>
+            <div class="card-content">
+              <div class="card-title">1 phiếu e-gift sẵn sàng để nhận</div>
+              <div class="card-meta">Anh đã đủ 3 cuộc hẹn từ giới thiệu, bấm để xác nhận với Luân</div>
+            </div>
+            <i class="ti ti-chevron-right" style="color: var(--primary); font-size: 20px;" aria-hidden="true"></i>
+          </div>
+        </div>
+
+        <div class="card card-accent" onclick="goto('rewards')">
+          <div class="card-row">
+            <div class="card-icon"><i class="ti ti-coffee" aria-hidden="true"></i></div>
+            <div class="card-content">
+              <div class="card-title">Còn 1 liên hệ nữa để nhận cà phê cùng Luân</div>
+              <div class="card-meta">Anh đang ở mốc 4/5 liên hệ quan tâm</div>
+            </div>
+            <i class="ti ti-chevron-right" style="color: var(--accent); font-size: 20px;" aria-hidden="true"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title">Có gì mới</div>
+          <a class="section-link" href="#referrals" onclick="goto('referrals'); return false;">Xem tất cả</a>
+        </div>
+
+        <div class="activity">
+          <div class="activity-icon activity-icon-success">
+            <i class="ti ti-check" aria-hidden="true"></i>
+          </div>
+          <div class="activity-content">
+            <div class="activity-text">Chị Hương xưởng may Hương Việt vừa chuyển sang <strong>Thành công</strong></div>
+            <div class="activity-time">2 ngày trước</div>
+          </div>
+        </div>
+
+        <div class="activity">
+          <div class="activity-icon activity-icon-info">
+            <i class="ti ti-presentation" aria-hidden="true"></i>
+          </div>
+          <div class="activity-content">
+            <div class="activity-text">Anh Quang chuỗi Hải Sản Quang đã được Luân demo</div>
+            <div class="activity-time">5 ngày trước</div>
+          </div>
+        </div>
+
+        <div class="activity">
+          <div class="activity-icon activity-icon-accent">
+            <i class="ti ti-phone" aria-hidden="true"></i>
+          </div>
+          <div class="activity-content">
+            <div class="activity-text">Công ty Đông Á đã được Luân liên hệ lần đầu</div>
+            <div class="activity-time">1 tuần trước</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-block" onclick="openReferralForm()">
+        <i class="ti ti-user-plus" aria-hidden="true"></i>
+        Giới thiệu khách hàng mới
+      </button>
+    </section>
+
+    <section class="view" data-view="referrals" aria-labelledby="referrals-title" hidden>
+      <div class="greeting">
+        <h1 class="greeting-hello" id="referrals-title">Khách anh đã giới thiệu</h1>
+        <p class="greeting-date">5 khách hàng từ tháng 3/2026</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="all" role="tab">Tất cả</button>
+        <button class="tab" data-filter="progress" role="tab">Đang xử lý</button>
+        <button class="tab" data-filter="won" role="tab">Thành công</button>
+        <button class="tab" data-filter="lost" role="tab">Không thành</button>
+      </div>
+
+      <div id="referral-list">
+        <div class="referral" data-status="progress">
+          <div class="referral-head">
+            <div>
+              <div class="referral-name">Công ty TNHH Thiên Phúc Logistics</div>
+              <div class="referral-meta">
+                <span><i class="ti ti-calendar" aria-hidden="true"></i> 15/4/2026</span>
+                <span><i class="ti ti-building" aria-hidden="true"></i> Logistics</span>
+              </div>
+            </div>
+            <span class="pill pill-progress">Đang đàm phán</span>
+          </div>
+        </div>
+
+        <div class="referral" data-status="progress">
+          <div class="referral-head">
+            <div>
+              <div class="referral-name">Anh Quang, chuỗi Hải Sản Quang</div>
+              <div class="referral-meta">
+                <span><i class="ti ti-calendar" aria-hidden="true"></i> 2/5/2026</span>
+                <span><i class="ti ti-building" aria-hidden="true"></i> F&B</span>
+              </div>
+            </div>
+            <span class="pill pill-progress">Đã demo</span>
+          </div>
+        </div>
+
+        <div class="referral" data-status="won">
+          <div class="referral-head">
+            <div>
+              <div class="referral-name">Chị Hương, xưởng may Hương Việt</div>
+              <div class="referral-meta">
+                <span><i class="ti ti-calendar" aria-hidden="true"></i> 20/3/2026</span>
+                <span><i class="ti ti-building" aria-hidden="true"></i> Sản xuất</span>
+              </div>
+            </div>
+            <span class="pill pill-won">Thành công</span>
+          </div>
+        </div>
+
+        <div class="referral" data-status="progress">
+          <div class="referral-head">
+            <div>
+              <div class="referral-name">Công ty Cổ phần Xây dựng Đông Á</div>
+              <div class="referral-meta">
+                <span><i class="ti ti-calendar" aria-hidden="true"></i> 10/6/2026</span>
+                <span><i class="ti ti-building" aria-hidden="true"></i> Xây dựng</span>
+              </div>
+            </div>
+            <span class="pill pill-new">Mới tiếp nhận</span>
+          </div>
+        </div>
+
+        <div class="referral" data-status="lost">
+          <div class="referral-head">
+            <div>
+              <div class="referral-name">Anh Tùng, chuỗi spa Tùng Beauty</div>
+              <div class="referral-meta">
+                <span><i class="ti ti-calendar" aria-hidden="true"></i> 28/2/2026</span>
+                <span><i class="ti ti-building" aria-hidden="true"></i> Dịch vụ</span>
+              </div>
+            </div>
+            <span class="pill pill-lost">Không thành</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" data-view="rewards" aria-labelledby="rewards-title" hidden>
+      <div class="greeting">
+        <h1 class="greeting-hello" id="rewards-title">Phần quà cảm ơn</h1>
+        <p class="greeting-date">Mỗi mốc đạt được, anh bấm một nút là Luân biết để gửi quà tận tay</p>
+      </div>
+
+      <div class="section">
+        <div class="reward">
+          <div class="reward-icon"><i class="ti ti-coffee" aria-hidden="true"></i></div>
+          <div class="reward-content">
+            <div class="reward-title">1 cốc cà phê cùng Luân</div>
+            <div class="reward-desc">Mỗi 5 liên hệ quan tâm anh giới thiệu</div>
+            <div class="reward-progress">
+              <div class="reward-bar"><div class="reward-bar-fill" style="width: 80%;"></div></div>
+              <span class="reward-progress-text">Còn 1 liên hệ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reward reward-claimable" id="reward-egift">
+          <div class="reward-icon"><i class="ti ti-gift" aria-hidden="true"></i></div>
+          <div class="reward-content">
+            <div class="reward-title">1 phiếu e-gift</div>
+            <div class="reward-desc">Sẵn sàng để Luân gửi cho anh</div>
+          </div>
+          <button class="btn btn-primary btn-small" onclick="claimReward('egift')">Nhận quà</button>
+        </div>
+
+        <div class="reward reward-claimed">
+          <div class="reward-icon"><i class="ti ti-package" aria-hidden="true"></i></div>
+          <div class="reward-content">
+            <div class="reward-title">1 hộp quà bí mật</div>
+            <div class="reward-meta">
+              <i class="ti ti-check" aria-hidden="true"></i> Đã nhận ngày 18/4/2026
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size: 13px; color: var(--text-tertiary); text-align: center; margin-top: var(--space-5);">
+        Sau khi anh bấm Nhận quà, Luân sẽ nhắn Zalo trong 24h để gửi quà tận tay.
+      </p>
+    </section>
+
+    <section class="view" data-view="tools" aria-labelledby="tools-title" hidden>
+      <div class="greeting">
+        <h1 class="greeting-hello" id="tools-title">Công cụ giới thiệu</h1>
+        <p class="greeting-date">Những gì giúp anh giới thiệu Luân dễ hơn cho bạn bè</p>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title">Mẫu mở lời với khách hàng</div>
+        </div>
+
+        <div class="tool" onclick="copyTemplate('manager')">
+          <div class="tool-icon"><i class="ti ti-briefcase" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">Cho chủ doanh nghiệp</div>
+            <div class="tool-desc">Mẫu tin nhắn ngắn để giới thiệu Luân và Base với chủ doanh nghiệp đang quan tâm hệ thống quản trị.</div>
+          </div>
+          <i class="ti ti-copy tool-arrow" aria-hidden="true"></i>
+        </div>
+
+        <div class="tool" onclick="copyTemplate('hr')">
+          <div class="tool-icon"><i class="ti ti-users-group" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">Cho HR Manager</div>
+            <div class="tool-desc">Mẫu giới thiệu nhấn mạnh vào Base HRM và quy trình nhân sự.</div>
+          </div>
+          <i class="ti ti-copy tool-arrow" aria-hidden="true"></i>
+        </div>
+
+        <div class="tool" onclick="copyTemplate('sales')">
+          <div class="tool-icon"><i class="ti ti-chart-line" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">Cho Sales Manager</div>
+            <div class="tool-desc">Mẫu giới thiệu cho đồng nghiệp ngành sales B2B, nhấn mạnh khía cạnh referral và CRM.</div>
+          </div>
+          <i class="ti ti-copy tool-arrow" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title">Câu chuyện thành công</div>
+        </div>
+
+        <div class="tool">
+          <div class="tool-icon"><i class="ti ti-trophy" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">Mercedes-Benz Haxaco</div>
+            <div class="tool-desc">Làm thế nào Haxaco triển khai Base để quản lý 500 nhân viên trên 12 chi nhánh.</div>
+          </div>
+          <i class="ti ti-external-link tool-arrow" aria-hidden="true"></i>
+        </div>
+
+        <div class="tool">
+          <div class="tool-icon"><i class="ti ti-trophy" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">DTC Group</div>
+            <div class="tool-desc">Quy trình bán hàng và onboarding khách hàng đồng bộ trên Base.</div>
+          </div>
+          <i class="ti ti-external-link tool-arrow" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="section-head">
+          <div class="section-title">Profile của Luân</div>
+        </div>
+
+        <div class="tool">
+          <div class="tool-icon"><i class="ti ti-user-circle" aria-hidden="true"></i></div>
+          <div class="tool-content">
+            <div class="tool-title">One-page giới thiệu</div>
+            <div class="tool-desc">PDF 1 trang về 7,000 giờ làm việc với Base và các vai trò của Luân, để gửi kèm khi giới thiệu.</div>
+          </div>
+          <i class="ti ti-download tool-arrow" aria-hidden="true"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" data-view="profile" aria-labelledby="profile-title" hidden>
+      <h1 class="sr-only" id="profile-title">Hồ sơ đối tác</h1>
+
+      <div class="profile-card">
+        <div class="profile-avatar">PT</div>
+        <div class="profile-name">Phúc Trần</div>
+        <div class="profile-meta">Đối tác đồng hành cùng Luân từ tháng 3/2026</div>
+      </div>
+
+      <div class="profile-info">
+        <div class="profile-info-row">
+          <div class="profile-info-label">Email</div>
+          <div class="profile-info-value">phuctran@example.com</div>
+        </div>
+        <div class="profile-info-row">
+          <div class="profile-info-label">Số điện thoại</div>
+          <div class="profile-info-value">0901 234 567</div>
+        </div>
+        <div class="profile-info-row">
+          <div class="profile-info-label">Công việc</div>
+          <div class="profile-info-value">Giám đốc kinh doanh</div>
+        </div>
+        <div class="profile-info-row">
+          <div class="profile-info-label">Quen Luân qua</div>
+          <div class="profile-info-value">Khách hàng cũ Base</div>
+        </div>
+      </div>
+
+      <a href="https://zalo.me/luanvo" class="btn btn-primary btn-block" style="margin-bottom: var(--space-2); text-decoration: none;">
+        <i class="ti ti-brand-zalo" aria-hidden="true"></i>
+        Nhắn Zalo cho Luân
+      </a>
+
+      <button class="btn btn-secondary btn-block" onclick="logout()">
+        <i class="ti ti-logout" aria-hidden="true"></i>
+        Đăng xuất
+      </button>
+    </section>
+
+    <button class="fab" onclick="openReferralForm()" aria-label="Giới thiệu khách hàng mới">
+      <i class="ti ti-plus" aria-hidden="true"></i>
+    </button>
+
+  </main>
+
+  <nav class="bottom-nav" aria-label="Điều hướng dưới">
+    <button class="bottom-nav-item active" data-nav="overview" onclick="goto('overview')">
+      <i class="ti ti-layout-dashboard" aria-hidden="true"></i>
+      <span>Tổng quan</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="referrals" onclick="goto('referrals')">
+      <i class="ti ti-users" aria-hidden="true"></i>
+      <span>Khách</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="rewards" onclick="goto('rewards')">
+      <i class="ti ti-gift" aria-hidden="true"></i>
+      <span>Quà</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="tools" onclick="goto('tools')">
+      <i class="ti ti-folder" aria-hidden="true"></i>
+      <span>Công cụ</span>
+    </button>
+    <button class="bottom-nav-item" data-nav="profile" onclick="goto('profile')">
+      <i class="ti ti-user" aria-hidden="true"></i>
+      <span>Hồ sơ</span>
+    </button>
+  </nav>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
